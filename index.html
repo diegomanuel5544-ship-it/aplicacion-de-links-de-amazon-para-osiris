@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Amazon Price Tracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-900 text-white p-6">
+
+    <h1 class="text-2xl font-bold mb-4">Amazon Price Tracker</h1>
+
+    <input id="urlInput" class="w-full p-3 rounded text-black" placeholder="Pega el link de Amazon" />
+
+    <button onclick="addProduct()" class="mt-3 px-4 py-2 bg-green-500 rounded">
+        Track Product
+    </button>
+
+    <div id="products" class="mt-6 space-y-4"></div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
